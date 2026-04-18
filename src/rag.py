@@ -1,8 +1,8 @@
-from pdf_processor import extract_text_from_pdf
-from chunker import chunk_pages
-from embedder import embed_chunks, embed_query
-from vector_store import VectorStore
-from llm import answer_from_context, clear_history  # ← add clear_history here
+from src.pdf_processor import extract_text_from_pdf
+from src.chunker import chunk_pages
+from src.embedder import embed_chunks, embed_query
+from src.vector_store import VectorStore
+from src.llm import answer_from_context, clear_history  # ← add clear_history here
 
 store = VectorStore()
 all_chunks = []

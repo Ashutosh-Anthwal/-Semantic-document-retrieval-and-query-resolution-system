@@ -1,21 +1,20 @@
-# Python
+# Virtual env
+.venv/
+
+# Python cache
 __pycache__/
 *.pyc
 
-# Virtual environment
-venv/
-env/
+# OS junk
+.DS_Store
+Thumbs.db
 
-# PyCharm
+# IDE
 .idea/
-
-# Environment variables
-.env
+.vscode/
 
 # Logs
 *.log
 
-# ML models / large files
-models/
-*.bin
-*.pt
+# Env files
+.env

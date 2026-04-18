@@ -1,5 +1,5 @@
 import gradio as gr
-from rag import load_pdf, ask_question
+from src.rag import load_pdf, ask_question
 
 def handle_upload(pdf_file):
     if pdf_file is None:
@@ -40,5 +40,5 @@ with gr.Blocks(title="📚 Doubt Finder", theme=gr.themes.Soft()) as app:
     upload_btn.click(fn=handle_upload, inputs=pdf_input, outputs=upload_status)
     ask_btn.click(fn=handle_question, inputs=question_input, outputs=[answer_output, sources_output])
 
-if __name__ == "__main__":
-    app.launch()
+def create_app():
+    return app
